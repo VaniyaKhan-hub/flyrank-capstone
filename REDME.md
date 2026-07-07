@@ -21,3 +21,4 @@ This repository contains my work for the FlyRank Frontend Internship.
 ## Author
 
 Vaniya Khan
+Web Developr
